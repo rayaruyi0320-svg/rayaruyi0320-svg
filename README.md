@@ -31,7 +31,7 @@ I'm especially interested in AI product design, multimodal and physical interact
 
 ### [ChartAloud](https://github.com/rayaruyi0320-svg/ChartAloud) · Accessible data storytelling · [Try it ↗](https://chartaloud.rayaruyi.com/)
 
-A chart-learning studio for exploring data beyond sight. Creators import a spreadsheet, map a series to sound, and publish a lesson; learners move through chart points with the keyboard, hear exact values, and ask a guide about the chart. Built with a team at the Triangle AI Hackathon 2026 (Duke Engineering).
+A chart-learning studio for exploring data beyond sight. Creators import a spreadsheet, map a series to sound, and publish a lesson; learners move through chart points with the keyboard, hear exact values, and ask a guide about the chart. Built with a team at the Triangle AI Hackathon 2026 (Duke Engineering), where it won **2nd Place in the Social Impact & Education Track**.
 
 ### [AI Playlist Copilot](https://github.com/rayaruyi0320-svg/ai-playlist-copilot) · Natural-language music retrieval
 
